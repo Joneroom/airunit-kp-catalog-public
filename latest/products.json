@@ -26593,6 +26593,62 @@
     "specifications": []
   },
   {
+    "id": "801/019",
+    "article": "801/019",
+    "parent_article": "801/019",
+    "name": "HAWK T1 - Payload Edition",
+    "display_name": "HAWK T1 - Payload Edition",
+    "short_description": null,
+    "price": 0,
+    "currency": null,
+    "category_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+    "category": {
+      "full_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+      "level_1": "Системи виявлення та протидії БПЛА AARTOS DDS",
+      "level_2": "Системи виявлення",
+      "level_3": "Hawk T1"
+    },
+    "images": [
+      "https://airunit.com.ua/content/images/32/hawk-t1-payload-edition-98133824953711_+a24b2407a8.png",
+      "https://airunit.com.ua/content/images/32/hawk-t1-payload-edition-38566551665301_+e2f5338dbc.png"
+    ],
+    "primary_image": "https://airunit.com.ua/content/images/32/hawk-t1-payload-edition-98133824953711_+a24b2407a8.png",
+    "has_images": true,
+    "link": "https://airunit.com.ua/hawk-t1-payload-edition/",
+    "is_modification": false,
+    "active": null,
+    "source": "horoshop",
+    "specifications": []
+  },
+  {
+    "id": "801/020",
+    "article": "801/020",
+    "parent_article": "801/020",
+    "name": "HAWK T1 - Stationary Edition",
+    "display_name": "HAWK T1 - Stationary Edition",
+    "short_description": null,
+    "price": 0,
+    "currency": null,
+    "category_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+    "category": {
+      "full_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+      "level_1": "Системи виявлення та протидії БПЛА AARTOS DDS",
+      "level_2": "Системи виявлення",
+      "level_3": "Hawk T1"
+    },
+    "images": [
+      "https://airunit.com.ua/content/images/33/hawk-t1-stationary-edition-33181888273933_+badc364848.png",
+      "https://airunit.com.ua/content/images/33/hawk-t1-stationary-edition-43060385705181_+911c138478.png"
+    ],
+    "primary_image": "https://airunit.com.ua/content/images/33/hawk-t1-stationary-edition-33181888273933_+badc364848.png",
+    "has_images": true,
+    "link": "https://airunit.com.ua/hawk-t1-stationary-edition/",
+    "is_modification": false,
+    "active": null,
+    "source": "horoshop",
+    "specifications": []
+  },
+  {
     "id": "503/056-IsoLOG-3D-DF-80-8",
     "article": "503/056-IsoLOG-3D-DF-80-8",
     "parent_article": "207/001",
@@ -31384,7 +31440,7 @@
     "name": "Подвійний зарядний пристрій Dual Battery Charger (HERO13 Black)",
     "display_name": "Подвійний зарядний пристрій Dual Battery Charger (HERO13 Black)",
     "short_description": null,
-    "price": 4999,
+    "price": 3999,
     "currency": null,
     "category_path": "Електроніка/Екшн-камери/GoPro/Аксесуари GoPro",
     "category": {
@@ -33224,7 +33280,7 @@
     "name": "Камера GoPro HERO (CHDHF-131-EU)",
     "display_name": "Камера GoPro HERO (CHDHF-131-EU)",
     "short_description": null,
-    "price": 10999,
+    "price": 11999,
     "currency": null,
     "category_path": "Електроніка/Екшн-камери/GoPro/Екшн-камери",
     "category": {
@@ -35255,6 +35311,33 @@
     "primary_image": "https://airunit.com.ua/content/images/28/dab-receiver-25313564219728_+f162bf4cc4.png",
     "has_images": true,
     "link": "https://airunit.com.ua/dab-receiver/",
+    "is_modification": false,
+    "active": null,
+    "source": "horoshop",
+    "specifications": []
+  },
+  {
+    "id": "122-064",
+    "article": "122-064",
+    "parent_article": "122-064",
+    "name": "Audio Wav File Writer",
+    "display_name": "Audio Wav File Writer",
+    "short_description": null,
+    "price": 0,
+    "currency": "UAH",
+    "category_path": "AARONIA AG/Контрольно-вимірювальні прилади/Програмне забезпечення",
+    "category": {
+      "full_path": "AARONIA AG/Контрольно-вимірювальні прилади/Програмне забезпечення",
+      "level_1": "AARONIA AG",
+      "level_2": "Контрольно-вимірювальні прилади",
+      "level_3": "Програмне забезпечення"
+    },
+    "images": [
+      "https://airunit.com.ua/content/images/31/audio-wav-file-writer-94752234899765_+4c0276cb29.png"
+    ],
+    "primary_image": "https://airunit.com.ua/content/images/31/audio-wav-file-writer-94752234899765_+4c0276cb29.png",
+    "has_images": true,
+    "link": "https://airunit.com.ua/audio-wav-file-writer/",
     "is_modification": false,
     "active": null,
     "source": "horoshop",

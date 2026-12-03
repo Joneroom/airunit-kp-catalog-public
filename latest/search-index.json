@@ -5418,6 +5418,18 @@
     "search_text": "801/006 aartos dds x9 aartos dds x9"
   },
   {
+    "article": "801/019",
+    "name": "HAWK T1 - Payload Edition",
+    "display_name": "HAWK T1 - Payload Edition",
+    "search_text": "801/019 hawk t1 - payload edition hawk t1 - payload edition"
+  },
+  {
+    "article": "801/020",
+    "name": "HAWK T1 - Stationary Edition",
+    "display_name": "HAWK T1 - Stationary Edition",
+    "search_text": "801/020 hawk t1 - stationary edition hawk t1 - stationary edition"
+  },
+  {
     "article": "503/056-IsoLOG-3D-DF-80-8",
     "name": "Антена IsoLOG 3D DF 80-8",
     "display_name": "Антена IsoLOG 3D DF 80-8",
@@ -7228,5 +7240,11 @@
     "name": "DAB+ Receiver",
     "display_name": "DAB+ Receiver",
     "search_text": "122-065 dab+ receiver dab+ receiver"
+  },
+  {
+    "article": "122-064",
+    "name": "Audio Wav File Writer",
+    "display_name": "Audio Wav File Writer",
+    "search_text": "122-064 audio wav file writer audio wav file writer"
   }
 ]
