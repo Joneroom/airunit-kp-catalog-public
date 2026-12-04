@@ -23755,6 +23755,33 @@
     "specifications": []
   },
   {
+    "id": "mr-4",
+    "article": "mr-4",
+    "parent_article": "mr-4",
+    "name": "Розвідувальний комплекс БпЛА «MR-4 TRIO»",
+    "display_name": "Розвідувальний комплекс БпЛА «MR-4 TRIO»",
+    "short_description": null,
+    "price": 0,
+    "currency": null,
+    "category_path": "БПЛА/Мультикоптери",
+    "category": {
+      "full_path": "БПЛА/Мультикоптери",
+      "level_1": "БПЛА",
+      "level_2": "Мультикоптери",
+      "level_3": null
+    },
+    "images": [
+      "https://airunit.com.ua/content/images/37/rozviduvalnyi-kompleks-bpla-mr-4-trio-61935255117931_+aaace5faf9.png"
+    ],
+    "primary_image": "https://airunit.com.ua/content/images/37/rozviduvalnyi-kompleks-bpla-mr-4-trio-61935255117931_+aaace5faf9.png",
+    "has_images": true,
+    "link": "https://airunit.com.ua/rozviduvalnyi-kompleks-bpla-mr-4-trio/",
+    "is_modification": false,
+    "active": null,
+    "source": "horoshop",
+    "specifications": []
+  },
+  {
     "id": "EF-RG-SOLAR-100",
     "article": "EF-RG-SOLAR-100",
     "parent_article": "EF-RG-SOLAR-100",
