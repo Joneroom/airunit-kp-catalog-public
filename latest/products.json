@@ -26676,6 +26676,116 @@
     "specifications": []
   },
   {
+    "id": "801/021",
+    "article": "801/021",
+    "parent_article": "801/021",
+    "name": "HAWK T1 Additional Payload",
+    "display_name": "HAWK T1 Additional Payload",
+    "short_description": null,
+    "price": 0,
+    "currency": null,
+    "category_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+    "category": {
+      "full_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+      "level_1": "Системи виявлення та протидії БПЛА AARTOS DDS",
+      "level_2": "Системи виявлення",
+      "level_3": "Hawk T1"
+    },
+    "images": [
+      "https://airunit.com.ua/content/images/34/hawk-t1-additional-payload-61773845933440_+37abd2708a.png"
+    ],
+    "primary_image": "https://airunit.com.ua/content/images/34/hawk-t1-additional-payload-61773845933440_+37abd2708a.png",
+    "has_images": true,
+    "link": "https://airunit.com.ua/hawk-t1-additional-payload/",
+    "is_modification": false,
+    "active": null,
+    "source": "horoshop",
+    "specifications": []
+  },
+  {
+    "id": "801/022",
+    "article": "801/022",
+    "parent_article": "801/022",
+    "name": "HAWK T1 Additional Stationary",
+    "display_name": "HAWK T1 Additional Stationary",
+    "short_description": null,
+    "price": 0,
+    "currency": null,
+    "category_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+    "category": {
+      "full_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+      "level_1": "Системи виявлення та протидії БПЛА AARTOS DDS",
+      "level_2": "Системи виявлення",
+      "level_3": "Hawk T1"
+    },
+    "images": [
+      "https://airunit.com.ua/content/images/35/hawk-t1-additional-stationary-90275535889600_+4ad2a4717b.png"
+    ],
+    "primary_image": "https://airunit.com.ua/content/images/35/hawk-t1-additional-stationary-90275535889600_+4ad2a4717b.png",
+    "has_images": true,
+    "link": "https://airunit.com.ua/hawk-t1-additional-stationary/",
+    "is_modification": false,
+    "active": null,
+    "source": "horoshop",
+    "specifications": []
+  },
+  {
+    "id": "801/023",
+    "article": "801/023",
+    "parent_article": "801/023",
+    "name": "HAWK T1 Комплект щогли для далекого діапазону",
+    "display_name": "HAWK T1 Комплект щогли для далекого діапазону",
+    "short_description": null,
+    "price": 0,
+    "currency": null,
+    "category_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+    "category": {
+      "full_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+      "level_1": "Системи виявлення та протидії БПЛА AARTOS DDS",
+      "level_2": "Системи виявлення",
+      "level_3": "Hawk T1"
+    },
+    "images": [
+      "https://airunit.com.ua/content/images/36/aartos-hawk-t1-long-range-mast-kit-64560758183430_+b7cc2db54b.png"
+    ],
+    "primary_image": "https://airunit.com.ua/content/images/36/aartos-hawk-t1-long-range-mast-kit-64560758183430_+b7cc2db54b.png",
+    "has_images": true,
+    "link": "https://airunit.com.ua/aartos-hawk-t1-long-range-mast-kit/",
+    "is_modification": false,
+    "active": null,
+    "source": "horoshop",
+    "specifications": []
+  },
+  {
+    "id": "car_Hawk T1",
+    "article": "car_Hawk T1",
+    "parent_article": "car_Hawk T1",
+    "name": "Mercedes-Benz Sprinter Panel van PRO 319 CDI із системою AARONIA HAWK T1",
+    "display_name": "Mercedes-Benz Sprinter Panel van PRO 319 CDI із системою AARONIA HAWK T1",
+    "short_description": null,
+    "price": 0,
+    "currency": null,
+    "category_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+    "category": {
+      "full_path": "Системи виявлення та протидії БПЛА AARTOS DDS/Системи виявлення/Hawk T1",
+      "level_1": "Системи виявлення та протидії БПЛА AARTOS DDS",
+      "level_2": "Системи виявлення",
+      "level_3": "Hawk T1"
+    },
+    "images": [
+      "https://airunit.com.ua/content/images/39/98278224935441_+56f8adf7b4.png",
+      "https://airunit.com.ua/content/images/39/mercedes-benz-sprinter-panel-van-pro-319-hawk-t1-94897229610392_+8a2a5a59a7.png",
+      "https://airunit.com.ua/content/images/39/96094474428530_+4a2d2f9303.png"
+    ],
+    "primary_image": "https://airunit.com.ua/content/images/39/98278224935441_+56f8adf7b4.png",
+    "has_images": true,
+    "link": "https://airunit.com.ua/mercedes-benz-sprinter-panel-van-pro-319-hawk-t1/",
+    "is_modification": false,
+    "active": null,
+    "source": "horoshop",
+    "specifications": []
+  },
+  {
     "id": "503/056-IsoLOG-3D-DF-80-8",
     "article": "503/056-IsoLOG-3D-DF-80-8",
     "parent_article": "207/001",
